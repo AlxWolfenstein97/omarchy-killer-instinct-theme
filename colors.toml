@@ -4,13 +4,13 @@ mode = "dark"
 # Loud accent for Limine / borders; pastel ANSI + lifted darker_background
 # for OmaVT/TTY (same slot split as Doom Eternal / Asphalt / HEV / Caged).
 accent = "#E8C040"
-selection = "#3F2460"
+selection = "#553D72"
 muted = "#6A5A78"
 
-background = "#100C14"
-dark_background = "#0A0810"
-darker_background = "#0E0A14"
-lighter_background = "#1C1628"
+background = "#231B32"
+dark_background = "#1A1425"
+darker_background = "#120F1A"
+lighter_background = "#392D51"
 
 foreground = "#F0E8D8"
 dark_foreground = "#8A7A98"
@@ -18,7 +18,7 @@ light_foreground = "#D4C8B8"
 bright_foreground = "#FFFFFF"
 
 hyprland_active_border = "rgba(E8C040ee) rgba(40E8FFee) 45deg"
-hyprland_inactive_border = "rgba(2A1840aa)"
+hyprland_inactive_border = "rgba(4C3B6Caa)"
 
 red = "#F38B94"
 yellow = "#F9EAAF"
