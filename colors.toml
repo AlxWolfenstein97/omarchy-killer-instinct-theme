@@ -1,9 +1,9 @@
 mode = "dark"
 
-# UltraTech pack — brushed-logo gold + Fulgore plasma cyan on purple void.
+# UltraTech pack — health-bar gold + Fulgore plasma cyan on purple void.
 # Loud accent for Limine / borders; pastel ANSI + lifted darker_background
 # for OmaVT/TTY (same slot split as Doom Eternal / Asphalt / HEV / Caged).
-accent = "#E8C040"
+accent = "#E9AD36"
 selection = "#452D63"
 muted = "#6A5A78"
 
@@ -17,22 +17,22 @@ dark_foreground = "#8A7A98"
 light_foreground = "#D4C8B8"
 bright_foreground = "#FFFFFF"
 
-hyprland_active_border = "rgba(E8C040ee) rgba(40E8FFee) 45deg"
+hyprland_active_border = "rgba(E9AD36ee) rgba(40E8FFee) 45deg"
 hyprland_inactive_border = "rgba(493969aa)"
 
 red = "#F97B86"
-yellow = "#FBE48C"
+yellow = "#EFC25E"
 orange = "#FC9F64"
-green = "#85D885"
+green = "#4FC585"
 cyan = "#40E8FF"
-blue = "#7799EC"
-magenta = "#D2A0EC"
+blue = "#5C9DF8"
+magenta = "#CD8BF7"
 brown = "#8A5A40"
 
 bright_red = "#FA969B"
-bright_yellow = "#FCF0AD"
-bright_green = "#A2E49A"
+bright_yellow = "#F5D68F"
+bright_green = "#7FD8A6"
 bright_cyan = "#80F0FF"
-bright_blue = "#97B0F3"
-bright_magenta = "#E7B7F3"
+bright_blue = "#8CB9FA"
+bright_magenta = "#DDAFFA"
 icon_mark = "#40E8FF"
