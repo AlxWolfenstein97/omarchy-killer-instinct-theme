@@ -59,10 +59,10 @@ Coming back to it later? Pick **Killer Instinct** in **Appearance > Theme**.
 | 8 | Jago alone, with a tiger in the blur |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
-Each wallpaper but the last starts with a short intro clip: the picture
-brightens in from dark and settles into place. The first one also has a calm
-loop, where the picture stays still
-while the purple mist swells and the fighters' eyes and armor lights pulse.
+Each wallpaper but the last starts with a short intro clip: shards slam in
+from both sides, gold against cyan. The first one also has a calm loop, where
+the picture stays still while the purple mist swells and the fighters' eyes
+and armor lights pulse.
 I'm mostly blind, so they look cool to me, but a well-sighted person might
 fairly call them trash. If that's you: swap in your own, or turn intros off
 with `omarchy theme bg intro disable`.
@@ -246,8 +246,8 @@ whole series. Where each one is from is in the
 
 A small script of mine renders the clips. An intro ends on the exact
 wallpaper, so nothing jumps when it stops, and a loop starts and ends on it
-too. In the loop the picture itself never moves, only light does. Omarchy's own
-Catppuccin clips set the bar for calm.
+too. In the loop the picture itself never moves, only light does. The idea of
+building the picture out of the dark comes from Omarchy's own Catppuccin clips.
 
 </details>
 
