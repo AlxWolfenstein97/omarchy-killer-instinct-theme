@@ -57,6 +57,7 @@ Coming back to it later? Pick **Killer Instinct** in **Appearance > Theme**.
 | 6 | Fulgore's plasma claws and Jago |
 | 7 | Sabrewulf in the lab, howling at the moon |
 | 8 | Jago alone, with a tiger in the blur |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark split by lightning, gold against cyan |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: shards slam in
