@@ -61,7 +61,8 @@ Coming back to it later? Pick **Killer Instinct** in **Appearance > Theme**.
 
 Each wallpaper but the last starts with a short intro clip: the picture
 brightens in from dark and settles into place. The first one also has a calm
-loop, where the picture stays still and its lights slowly breathe.
+loop, where the picture stays still
+while the purple mist swells and the fighters' eyes and armor lights pulse.
 I'm mostly blind, so they look cool to me, but a well-sighted person might
 fairly call them trash. If that's you: swap in your own, or turn intros off
 with `omarchy theme bg intro disable`.
